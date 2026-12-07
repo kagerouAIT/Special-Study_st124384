@@ -1,4 +1,4 @@
-# Evaluating the Effect of Price, Event, and SNAP Variables on Item-Level Food Demand Forecasting: A Comparison of SARIMAX and LSTM
+# Evaluating the Effect of attached Variables on Item-Level Food Demand Forecasting: A Comparison of SARIMAX and LSTM
 
 Code and results for the Special Study report of the same title (Tairo Kageyama,
 Asian Institute of Technology).
