@@ -1,0 +1,4 @@
+item,result,basis
+H1 (hypothesis): daily WMAPE of ② is lower than that of ①,Not supported,② significantly better in the daily main tests: 0/2
+H2 (prior expectation): monthly ①→② is within ±1 point,Different from expected,M_h1: ①→② (SARIMA→SARIMAX): Cannot be judged; M_h1: ①→② (LSTM): Cannot be judged
+H3 (prior expectation): MASE>1 and bias>0 for 635 and 808,Different from expected (pairs where it does not hold 16/34),h3_focus_skus.csv

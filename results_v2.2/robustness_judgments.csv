@@ -1,0 +1,5 @@
+check,test,n_sku,excluded_skus,mean_diff_main,mean_diff_check,HL_main,HL_check,n_improved_main,n_improved_check,p_check_exploratory,direction_main,direction_check,same_direction
+shifted_split,M_h1: ①→② (SARIMA→SARIMAX),10,,0.006990863841293694,0.007410411357688868,0.0018504167469061208,0.002236245666423095,3,2,0.15357639654998376,② worse,② worse,True
+shifted_split,D_h7: ①→② (SARIMA→SARIMAX),10,,-0.002902811087497624,-0.004003635096745668,-0.0023821948404579713,-0.004003917733940474,7,9,0.005859375,② better,② better,True
+fixed_order,M_h1: ①→② (SARIMA→SARIMAX),10,,0.006990863841293694,0.001199144920359029,0.0018504167469061208,-0.0011538763345731243,3,8,0.375,② worse,② better,False
+fixed_order,D_h7: ①→② (SARIMA→SARIMAX),10,,-0.002902811087497624,-0.014101296271061058,-0.0023821948404579713,-0.004838609055314039,7,8,0.037109375,② better,② better,True

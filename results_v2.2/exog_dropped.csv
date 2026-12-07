@@ -1,0 +1,4 @@
+Split,SKU,Granularity,Dataset,Variable,reason
+shifted,FOODS_3_252,Monthly,M_m5,price,Constant in the training period (one distinct value or fewer)
+shifted,FOODS_3_252,Daily,D_m5,price,Constant in the training period (one distinct value or fewer)
+shifted,FOODS_3_252,Daily,D_sales+price,price,Constant in the training period (one distinct value or fewer)

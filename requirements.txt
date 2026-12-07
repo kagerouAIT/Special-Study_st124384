@@ -1,0 +1,24 @@
+# Python 3.10.6 (see results_v2.2/environment.txt)
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.2
+statsmodels==0.14.6
+matplotlib==3.10.0
+cycler==0.12.1
+seaborn==0.13.2
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Special_course_v2.2.ipynb only (model training)
+pmdarima==2.1.1
+tensorflow==2.21.0
+keras==3.12.2
+
+# Jupyter
+ipython==8.34.0
+ipykernel==6.29.5
+nbconvert==7.17.1
+Jinja2==3.1.6   # required by pandas Styler
+
+# Optional: Excel export in SS_result_Analysis_EN.ipynb (skipped if missing)
+# openpyxl

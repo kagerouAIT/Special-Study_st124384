@@ -1,0 +1,9 @@
+run_datetime: 2026-10-16 09:44:30.452225
+SMOKE: False
+python: 3.10.6
+statsmodels: 0.14.6
+pmdarima: 2.1.1
+tensorflow: 2.21.0
+numpy: 2.2.6
+pandas: 2.2.3
+scipy: 1.15.2

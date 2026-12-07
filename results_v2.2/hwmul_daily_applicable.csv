@@ -1,0 +1,11 @@
+SKU,applicable,reason
+FOODS_3_586,True,
+FOODS_3_252,True,
+FOODS_3_555,True,
+FOODS_3_714,True,
+FOODS_3_694,True,
+FOODS_3_587,False,48 days with zero sales in the training period
+FOODS_3_226,True,
+FOODS_3_635,False,41 days with zero sales in the training period
+FOODS_3_541,False,39 days with zero sales in the training period
+FOODS_3_808,False,37 days with zero sales in the training period

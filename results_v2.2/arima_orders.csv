@@ -1,0 +1,81 @@
+Split,SKU,Granularity,Model,order,seasonal_order,status,d_kpss,D,intercept_rule,intercept_selected,intercept_matches_rule
+main,FOODS_3_586,Monthly,ARIMA,"(1, 1, 0)",,ok,1,0,False,False,True
+main,FOODS_3_586,Monthly,SARIMA,"(1, 0, 0)","(0, 1, 0, 12)",ok,0,1,False,True,False
+main,FOODS_3_252,Monthly,ARIMA,"(1, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_252,Monthly,SARIMA,"(1, 0, 0)","(1, 1, 1, 12)",ok,0,1,False,False,True
+main,FOODS_3_555,Monthly,ARIMA,"(1, 1, 0)",,ok,1,0,False,False,True
+main,FOODS_3_555,Monthly,SARIMA,"(1, 0, 0)","(0, 1, 0, 12)",ok,0,1,False,True,False
+main,FOODS_3_714,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_714,Monthly,SARIMA,"(1, 0, 2)","(0, 1, 0, 12)",ok,0,1,False,False,True
+main,FOODS_3_694,Monthly,ARIMA,"(1, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_694,Monthly,SARIMA,"(1, 0, 0)","(0, 0, 1, 12)",ok,0,0,True,True,True
+main,FOODS_3_587,Monthly,ARIMA,"(1, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_587,Monthly,SARIMA,"(1, 0, 0)","(0, 0, 1, 12)",ok,0,0,True,True,True
+main,FOODS_3_226,Monthly,ARIMA,"(0, 1, 1)",,ok,1,0,False,False,True
+main,FOODS_3_226,Monthly,SARIMA,"(0, 1, 2)","(1, 0, 0, 12)",ok,1,0,False,False,True
+main,FOODS_3_635,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_635,Monthly,SARIMA,"(0, 1, 2)","(0, 1, 1, 12)",ok,1,1,False,False,True
+main,FOODS_3_541,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_541,Monthly,SARIMA,"(0, 1, 1)","(0, 1, 1, 12)",ok,1,1,False,False,True
+main,FOODS_3_808,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+main,FOODS_3_808,Monthly,SARIMA,"(0, 1, 0)","(0, 1, 1, 12)",ok,1,1,False,False,True
+main,FOODS_3_586,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_586,Daily,SARIMA,"(0, 0, 1)","(1, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_252,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_252,Daily,SARIMA,"(1, 0, 0)","(1, 1, 0, 7)",ok,0,1,False,False,True
+main,FOODS_3_555,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_555,Daily,SARIMA,"(0, 0, 2)","(1, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_714,Daily,ARIMA,"(2, 0, 2)",,ok,0,0,True,True,True
+main,FOODS_3_714,Daily,SARIMA,"(1, 0, 1)","(1, 1, 0, 7)",ok,0,1,False,False,True
+main,FOODS_3_694,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_694,Daily,SARIMA,"(0, 0, 2)","(0, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_587,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_587,Daily,SARIMA,"(2, 0, 2)","(0, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_226,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_226,Daily,SARIMA,"(0, 0, 1)","(1, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_635,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_635,Daily,SARIMA,"(2, 0, 1)","(0, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_541,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_541,Daily,SARIMA,"(2, 0, 2)","(1, 1, 1, 7)",ok,0,1,False,False,True
+main,FOODS_3_808,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+main,FOODS_3_808,Daily,SARIMA,"(2, 0, 1)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_586,Monthly,ARIMA,"(1, 1, 0)",,ok,1,0,False,False,True
+shifted,FOODS_3_586,Monthly,SARIMA,"(0, 1, 0)","(0, 1, 0, 12)",ok,1,1,False,False,True
+shifted,FOODS_3_586,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_586,Daily,SARIMA,"(0, 0, 2)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_252,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+shifted,FOODS_3_252,Monthly,SARIMA,"(0, 0, 1)","(0, 1, 0, 12)",ok,0,1,False,True,False
+shifted,FOODS_3_252,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_252,Daily,SARIMA,"(1, 0, 0)","(1, 1, 0, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_555,Monthly,ARIMA,"(1, 1, 0)",,ok,1,0,False,False,True
+shifted,FOODS_3_555,Monthly,SARIMA,"(0, 1, 0)","(0, 1, 1, 12)",ok,1,1,False,False,True
+shifted,FOODS_3_555,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_555,Daily,SARIMA,"(0, 0, 2)","(1, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_714,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+shifted,FOODS_3_714,Monthly,SARIMA,"(0, 0, 0)","(0, 1, 1, 12)",ok,0,1,False,True,False
+shifted,FOODS_3_714,Daily,ARIMA,"(2, 0, 2)",,ok,0,0,True,True,True
+shifted,FOODS_3_714,Daily,SARIMA,"(1, 0, 1)","(1, 1, 0, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_694,Monthly,ARIMA,"(0, 0, 0)",,ok,0,0,True,True,True
+shifted,FOODS_3_694,Monthly,SARIMA,"(0, 0, 1)","(0, 1, 0, 12)",ok,0,1,False,False,True
+shifted,FOODS_3_694,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_694,Daily,SARIMA,"(0, 0, 1)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_587,Monthly,ARIMA,"(0, 1, 0)",,ok,1,0,False,False,True
+shifted,FOODS_3_587,Monthly,SARIMA,"(0, 1, 0)","(1, 0, 0, 12)",ok,1,0,False,False,True
+shifted,FOODS_3_587,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_587,Daily,SARIMA,"(2, 0, 1)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_226,Monthly,ARIMA,"(0, 1, 1)",,ok,1,0,False,False,True
+shifted,FOODS_3_226,Monthly,SARIMA,"(1, 0, 2)","(1, 1, 0, 12)",ok,0,1,False,False,True
+shifted,FOODS_3_226,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_226,Daily,SARIMA,"(0, 0, 2)","(1, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_635,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+shifted,FOODS_3_635,Monthly,SARIMA,"(1, 0, 0)","(0, 1, 0, 12)",ok,0,1,False,False,True
+shifted,FOODS_3_635,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_635,Daily,SARIMA,"(2, 0, 2)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_541,Monthly,ARIMA,"(2, 0, 1)",,ok,0,0,True,True,True
+shifted,FOODS_3_541,Monthly,SARIMA,"(1, 0, 0)","(0, 1, 0, 12)",ok,0,1,False,False,True
+shifted,FOODS_3_541,Daily,ARIMA,"(2, 1, 1)",,ok,1,0,False,False,True
+shifted,FOODS_3_541,Daily,SARIMA,"(2, 0, 2)","(0, 1, 1, 7)",ok,0,1,False,False,True
+shifted,FOODS_3_808,Monthly,ARIMA,"(2, 0, 0)",,ok,0,0,True,True,True
+shifted,FOODS_3_808,Monthly,SARIMA,"(1, 0, 0)","(1, 1, 0, 12)",ok,0,1,False,False,True
+shifted,FOODS_3_808,Daily,ARIMA,"(2, 1, 2)",,ok,1,0,False,False,True
+shifted,FOODS_3_808,Daily,SARIMA,"(2, 0, 1)","(0, 1, 1, 7)",ok,0,1,False,False,True
